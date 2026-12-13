@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1633"/>
+      <stop offset="0.5" stop-color="#0E2450"/>
+      <stop offset="1" stop-color="#12306A"/>
+    </linearGradient>
+    <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0 L0 0 0 46" fill="none" stroke="#5EEAD4" stroke-width="1" opacity="0.35"/>
+    </pattern>
+    <clipPath id="round">
+      <rect width="512" height="512" rx="112"/>
+    </clipPath>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#grid)" opacity="0.12" clip-path="url(#round)"/>
+
+  <g filter="url(#glow)">
+    <rect x="140" y="132" width="232" height="268" rx="18" fill="#22D3EE" fill-opacity="0.06" stroke="#22D3EE" stroke-width="5"/>
+    <line x1="176" y1="188" x2="278" y2="188" stroke="#67E8F9" stroke-width="11" stroke-linecap="round"/>
+    <line x1="176" y1="234" x2="336" y2="234" stroke="#22D3EE" stroke-width="8" stroke-linecap="round" opacity="0.85"/>
+    <line x1="176" y1="270" x2="308" y2="270" stroke="#22D3EE" stroke-width="8" stroke-linecap="round" opacity="0.85"/>
+    <line x1="176" y1="306" x2="328" y2="306" stroke="#22D3EE" stroke-width="8" stroke-linecap="round" opacity="0.85"/>
+  </g>
+
+  <g filter="url(#glow)">
+    <circle cx="314" cy="352" r="30" fill="#0A1633" stroke="#22D3EE" stroke-width="5"/>
+    <path d="M301 352 l9 9 l18 -21" fill="none" stroke="#67E8F9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
